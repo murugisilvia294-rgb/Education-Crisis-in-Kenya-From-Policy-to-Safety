@@ -136,28 +136,25 @@ Rather than relying on static reports, decision-makers can interact with dynamic
 ## Repository Structure
 
 ```
-Education-Risk-Intelligence/
+Education-Crisis-in-Kenya-From-Policy-to-Safety/
 │
-├── data/
-│   ├── raw-data/
-│   └── processed-data/
+├── school_unrest_project/
+│   ├── data/
+│   │   └── school_unrest_kenya.csv      # 10 counties, cleaned
+│   ├── Excel Analysis/                  # Google Sheets charts
+│   ├── Notebooks Analysis/              # Python (Colab) outputs
+│   ├── Power Bi Analysis/               # Dashboard screenshots
+│   └── README.md
 │
-├── dashboards/
-│   └── Power BI Files
+├── docs/
+│   └── Schools_Unrest Docs/             # Executive summary & overview (PDF)
 │
-├── python/
-│   └── Analysis Notebooks
-│
-├── reports/
-│   └── Executive Summary
-│
-├── images/
-│   └── Dashboard Screenshots
-│
-├── documentation/
-│
+├── requirements.txt
 └── README.md
 ```
+
+> The CBC Transition Readiness analysis that this project builds on lives in its own repository:
+> [CBC-Transition-Readiness-Analysis-Kenya](https://github.com/murugisilvia294-rgb/CBC-Transition-Readiness-Analysis-Kenya).
 
 ---
 
@@ -165,20 +162,20 @@ Education-Risk-Intelligence/
 
 <img width="1246" height="676" alt="County Detail" src="https://github.com/user-attachments/assets/6c5e687e-195c-4319-a79e-da6827defeb2" />
 
+---
 
+## Data Source & Limitations
 
-Recommended screenshots:
-
-- Executive Dashboard
-- CBC Readiness Dashboard
-- County-Level Map
-- School Safety Dashboard
+- **Source:** _TODO before merging — name where the county figures came from (e.g. news reports, Ministry of Education statements), with links._
+- **Sample size:** 10 counties affected by school unrest in Term 2. Results are exploratory and not representative of all Kenyan schools.
+- **Composite Risk Score:** built from infrastructure grade, fire safety compliance and dormitory overcrowding. Because overcrowding is one of its inputs, the strong correlation between overcrowding and the risk score (r = 0.94) is partly built in and should not be read as proof that overcrowding causes unrest.
+- **Next step:** test the same model on a larger, school-level dataset.
 
 ---
 
 ## About This Portfolio
 
-This project is part of my Business Intelligence portfolio, where I apply Power BI, Python, SQL, and Excel to transform complex datasets into actionable insights that help organizations make better decisions through data.
+This project is part of my Business Intelligence portfolio, where I apply Power BI, Python and Excel to transform complex datasets into actionable insights that help organizations make better decisions through data.
 
 If you'd like to connect or discuss this project, feel free to reach out through my LinkedIn profile.
     
